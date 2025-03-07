@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_item"
+    android:fitsSystemWindows="true"
+    android:padding="@dimen/_10sdp"
+    tools:context=".activity.DetailsBucketPictureActivity">
+
+    <RelativeLayout
+        android:id="@+id/rlToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_42sdp">
+
+        <ImageView
+            android:id="@+id/ivBack"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerVertical="true"
+            android:background="@color/background_item"
+            android:padding="@dimen/_10sdp"
+            android:src="@drawable/ic_back"
+            app:tint="@color/yellow" />
+
+        <TextView
+            android:id="@+id/tvBucket"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_16ssp" />
+
+        <ImageView
+            android:id="@+id/ivMore"
+            android:layout_width="@dimen/_38sdp"
+            android:layout_height="match_parent"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="@dimen/_8sdp"
+            android:background="@drawable/effect_custom"
+            android:padding="@dimen/_4sdp"
+            android:src="@drawable/ic_more"
+            app:tint="@color/yellow" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/rlToolbar"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:layout_marginEnd="@dimen/_4sdp"
+        android:padding="@dimen/_2sdp">
+
+        <EditText
+            android:id="@+id/etSearch"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_34sdp"
+            android:layout_centerVertical="true"
+            android:background="@drawable/boder_layout"
+            android:hint="@string/search"
+            android:inputType="text"
+            android:isScrollContainer="true"
+            android:maxLines="1"
+            android:paddingStart="@dimen/_10sdp"
+            android:textColor="@color/black"
+            android:verticalScrollbarPosition="defaultPosition"
+            tools:ignore="RtlSymmetry" />
+
+        <ImageView
+            android:id="@+id/ivExitSearch"
+            android:layout_width="@dimen/_28sdp"
+            android:layout_height="@dimen/_28sdp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@color/trans"
+            android:padding="@dimen/_6sdp"
+            android:src="@drawable/ic_search"
+            app:tint="@color/yellow" />
+    </RelativeLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rcvVideo"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/rlSearch"
+        android:padding="@dimen/_10sdp"
+        android:scrollbars="none" />
+
+</RelativeLayout>

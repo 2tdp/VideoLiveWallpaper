@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:layout_marginStart="@dimen/_20sdp"
+    android:layout_marginEnd="@dimen/_20sdp"
+    android:background="@drawable/boder_layout"
+    android:orientation="vertical">
+
+    <RadioGroup
+        android:id="@+id/rgSort"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rbDefault"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/selector_top"
+            android:button="@android:color/transparent"
+            android:gravity="center"
+            android:padding="@dimen/_10sdp"
+            android:text="@string/df"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_13ssp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="#8C8C8C" />
+
+        <RadioButton
+            android:id="@+id/rbDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/selector_center"
+            android:button="@android:color/transparent"
+            android:gravity="center"
+            android:padding="@dimen/_10sdp"
+            android:text="@string/duration"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_13ssp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="#8C8C8C" />
+
+        <RadioButton
+            android:id="@+id/rbName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/selector_center"
+            android:button="@android:color/transparent"
+            android:gravity="center"
+            android:padding="@dimen/_10sdp"
+            android:text="@string/name"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_13ssp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="#8C8C8C" />
+
+        <RadioButton
+            android:id="@+id/rbSize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/selector_bottom"
+            android:button="@android:color/transparent"
+            android:gravity="center"
+            android:padding="@dimen/_10sdp"
+            android:text="@string/size"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_13ssp" />
+    </RadioGroup>
+</LinearLayout>
