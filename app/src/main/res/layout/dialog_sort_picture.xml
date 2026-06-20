@@ -5,7 +5,7 @@
     android:layout_gravity="center"
     android:layout_marginStart="@dimen/_20sdp"
     android:layout_marginEnd="@dimen/_20sdp"
-    android:background="@drawable/boder_layout"
+    android:background="@drawable/boder_dialog"
     android:orientation="vertical">
 
     <RadioGroup

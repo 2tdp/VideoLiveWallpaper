@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "400852042131",
+    "project_id": "skynet-fd751",
+    "storage_bucket": "skynet-fd751.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400852042131:android:d76dde3f7d2bdb1d9ea866",
+        "android_client_info": {
+          "package_name": "com.datnt.videolivewallpapermaker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2EmoFyds3OCdKkeW5Bf2GJi3tAr2qB8g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,5 +1,6 @@
 <resources>
     <string name="app_name">Wallpaper Maker</string>
+
     <string name="video">Video</string>
     <string name="picture">Picture</string>
     <string name="allow">Allow</string>
@@ -30,9 +31,16 @@
     <string name="to_work_needs_access_to_your_audio_files">To work, \"Wallpaper Maker\" app needs access to your media files.</string>
     <string name="toast_exit">Press 1 more time to exit</string>
 
-    <string name="navigation_open">Navigation Open</string>
-    <string name="navigation_close">Navigation Close</string>
-
+    <string name="update_now">Update now</string>
+    <string name="des_update">Please, update app to new version to continue using</string>
+    <string name="title_update">New version available</string>
+    <string name="no_internet_connection">No Internet Connection</string>
+    <string name="please_check_your_network_connection_and_try_again">Please check your network connection and try again</string>
+    <string name="go_to_setting">Go to setting</string>
+    <string name="stay">Stay</string>
+    <string name="exit">Exit</string>
+    <string name="exit_the_app">Exit the app?</string>
+    <string name="are_you_sure_to_exit_the_app">Are you sure to exit the app?</string>
 
     <string-array name="time_Slide">
         <item>5 second</item>
@@ -45,4 +53,5 @@
         <item>60 minute</item>
     </string-array>
 
+    <string name="unknown_error_occurred">Unknown error occurred</string>
 </resources>
